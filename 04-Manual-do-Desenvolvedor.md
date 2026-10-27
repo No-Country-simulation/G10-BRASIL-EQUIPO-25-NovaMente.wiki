@@ -92,7 +92,7 @@ Adicione o seguinte conteúdo com a sua chave real da API do Google Gemini:
 GOOGLE_API_KEY=sua_chave_api_do_google_aqui
 
 # Configurações do motor e persistência
-MODELO_LLM=gemini-2.0-flash
+MODELO_LLM=gemini-3.8-flash
 CHROMA_DIR=./chroma_db
 DEBUG=true
 ```
