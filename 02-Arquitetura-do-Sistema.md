@@ -1,3 +1,5 @@
+NovaMente transforma documentos técnicos em materiais educacionais personalizados: a interface coleta fonte e parâmetros, a API cria um job assíncrono, e o worker coordena processamento RAG, geração e avaliação antes de persistir e expor o pacote. A interface também acompanha jobs, consulta histórico e oferece renderização e exportação. A arquitetura dos principais passos do backend é sustentada pelos trechos e pelo índice; algumas ligações da interface e capacidades documentadas sem código amostrado ficam sem evidência direta.
+
 [![Architecture diagram of no-country-simulation/g10-brasil-equipo-25-novamente](https://gitdiagram.com/no-country-simulation/g10-brasil-equipo-25-novamente/diagram.png)](https://gitdiagram.com/no-country-simulation/g10-brasil-equipo-25-novamente?utm_source=readme&utm_medium=picture)
 
 [![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/no-country-simulation/g10-brasil-equipo-25-novamente?utm_source=readme&utm_medium=badge)
